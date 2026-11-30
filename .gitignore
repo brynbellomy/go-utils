@@ -2,3 +2,5 @@
 .omega.json
 .claude/
 .DS_Store
+
+.envrc
